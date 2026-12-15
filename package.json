@@ -1,0 +1,9 @@
+{
+  "name": "smart-study-material-organizer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.js"
+  }
+}
